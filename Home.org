@@ -3,7 +3,7 @@ Welcome to the org-make-toc wiki!
 
 - [[#links][file + heading link]]
 - [[#lol-this-is-a-title][another link]]
-- [#still-works]
+- [[#still-works][still works]]
 - [[#but not if you omit dashes][but not if you omit dashes]]
 - [[#but-not-if-you-omit-dashes][hack a little harder next time]]
 
