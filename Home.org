@@ -23,3 +23,41 @@ The basic structure of Org Mode files consists of headings, which are marked wit
 One of the most powerful features of Org Mode is its ability to create and manage to-do lists. To-do items can be marked with a checkbox, and Org Mode provides several commands for marking items as done, scheduling them for a specific date or time, setting deadlines, and prioritizing them. This makes it easy to keep track of tasks and ensure that nothing falls through the cracks.
 
 * lol this is a title
+
+Org Mode is a powerful plain text markup language, created by Carsten Dominik, that is used for organizing, planning, and note-taking within the Emacs text editor. It provides a versatile and efficient way to structure, manage, and manipulate data, making it a popular choice among developers, writers, researchers, and other professionals who need to keep track of complex projects and tasks.
+
+One of the most significant advantages of Org Mode is its flexibility. It can be used for a wide range of tasks, including managing to-do lists, taking notes, creating outlines, tracking time, and organizing projects. Org Mode files are written in plain text, which makes them easy to share and collaborate on, and can be easily converted to other formats such as HTML, LaTeX, and PDF.
+
+The basic structure of Org Mode files consists of headings, which are marked with asterisks, and can be nested to create a hierarchy. Each heading can have a corresponding body of text, which can contain any type of content, including lists, tables, code blocks, and links. This makes it easy to organize and categorize information, and to quickly navigate through large documents.
+
+One of the most powerful features of Org Mode is its ability to create and manage to-do lists. To-do items can be marked with a checkbox, and Org Mode provides several commands for marking items as done, scheduling them for a specific date or time, setting deadlines, and prioritizing them. This makes it easy to keep track of tasks and ensure that nothing falls through the cracks.
+
+* another link
+
+Org Mode is a powerful plain text markup language, created by Carsten Dominik, that is used for organizing, planning, and note-taking within the Emacs text editor. It provides a versatile and efficient way to structure, manage, and manipulate data, making it a popular choice among developers, writers, researchers, and other professionals who need to keep track of complex projects and tasks.
+
+One of the most significant advantages of Org Mode is its flexibility. It can be used for a wide range of tasks, including managing to-do lists, taking notes, creating outlines, tracking time, and organizing projects. Org Mode files are written in plain text, which makes them easy to share and collaborate on, and can be easily converted to other formats such as HTML, LaTeX, and PDF.
+
+The basic structure of Org Mode files consists of headings, which are marked with asterisks, and can be nested to create a hierarchy. Each heading can have a corresponding body of text, which can contain any type of content, including lists, tables, code blocks, and links. This makes it easy to organize and categorize information, and to quickly navigate through large documents.
+
+One of the most powerful features of Org Mode is its ability to create and manage to-do lists. To-do items can be marked with a checkbox, and Org Mode provides several commands for marking items as done, scheduling them for a specific date or time, setting deadlines, and prioritizing them. This makes it easy to keep track of tasks and ensure that nothing falls through the cracks.
+
+* still works
+
+Org Mode is a powerful plain text markup language, created by Carsten Dominik, that is used for organizing, planning, and note-taking within the Emacs text editor. It provides a versatile and efficient way to structure, manage, and manipulate data, making it a popular choice among developers, writers, researchers, and other professionals who need to keep track of complex projects and tasks.
+
+One of the most significant advantages of Org Mode is its flexibility. It can be used for a wide range of tasks, including managing to-do lists, taking notes, creating outlines, tracking time, and organizing projects. Org Mode files are written in plain text, which makes them easy to share and collaborate on, and can be easily converted to other formats such as HTML, LaTeX, and PDF.
+
+The basic structure of Org Mode files consists of headings, which are marked with asterisks, and can be nested to create a hierarchy. Each heading can have a corresponding body of text, which can contain any type of content, including lists, tables, code blocks, and links. This makes it easy to organize and categorize information, and to quickly navigate through large documents.
+
+One of the most powerful features of Org Mode is its ability to create and manage to-do lists. To-do items can be marked with a checkbox, and Org Mode provides several commands for marking items as done, scheduling them for a specific date or time, setting deadlines, and prioritizing them. This makes it easy to keep track of tasks and ensure that nothing falls through the cracks.
+
+* but not if you omit dashes
+
+Org Mode is a powerful plain text markup language, created by Carsten Dominik, that is used for organizing, planning, and note-taking within the Emacs text editor. It provides a versatile and efficient way to structure, manage, and manipulate data, making it a popular choice among developers, writers, researchers, and other professionals who need to keep track of complex projects and tasks.
+
+One of the most significant advantages of Org Mode is its flexibility. It can be used for a wide range of tasks, including managing to-do lists, taking notes, creating outlines, tracking time, and organizing projects. Org Mode files are written in plain text, which makes them easy to share and collaborate on, and can be easily converted to other formats such as HTML, LaTeX, and PDF.
+
+The basic structure of Org Mode files consists of headings, which are marked with asterisks, and can be nested to create a hierarchy. Each heading can have a corresponding body of text, which can contain any type of content, including lists, tables, code blocks, and links. This makes it easy to organize and categorize information, and to quickly navigate through large documents.
+
+One of the most powerful features of Org Mode is its ability to create and manage to-do lists. To-do items can be marked with a checkbox, and Org Mode provides several commands for marking items as done, scheduling them for a specific date or time, setting deadlines, and prioritizing them. This makes it easy to keep track of tasks and ensure that nothing falls through the cracks.
