@@ -1,8 +1,11 @@
 Welcome to the org-make-toc wiki!
 
 
-[[#links][file + heading link]]
-[[#lol-this-is-a-title][another link]]
+- [[#links][file + heading link]]
+- [[#lol-this-is-a-title][another link]]
+- [[#still-works]]
+- [[#but not if you omit dashes][but not if you omit dashes]]
+- [[#but-not-if-you-omit-dashes][hack a little harder next time]]
 
 Org Mode is a powerful plain text markup language, created by Carsten Dominik, that is used for organizing, planning, and note-taking within the Emacs text editor. It provides a versatile and efficient way to structure, manage, and manipulate data, making it a popular choice among developers, writers, researchers, and other professionals who need to keep track of complex projects and tasks.
 
