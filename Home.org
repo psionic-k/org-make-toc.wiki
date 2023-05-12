@@ -1,7 +1,7 @@
 Welcome to the org-make-toc wiki!
 
 
-- [[#links][file + heading link]]
+- [[#links ][extra space causes failure?]]
 - [[#lol-this-is-a-title][another link]]
 - [[#still-works][still works]]
 - [[#but not if you omit dashes][but not if you omit dashes]]
